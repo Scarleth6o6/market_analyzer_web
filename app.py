@@ -10,7 +10,6 @@ from typing import Dict, List, Any, Optional
 app = Flask(__name__)
 
 # ===== 3. CONFIGURACIÓN DE RUTAS Y SETUP =====
-# (Eliminados imports duplicados)
 
 # Configurar rutas UNA VEZ al inicio
 current_dir = os.path.dirname(os.path.abspath(__file__))
@@ -25,7 +24,7 @@ sys.path.insert(0, desktop_dir)
 EVENTS_FILE = 'data/events.json'
 DEFAULT_AREA = "Edmonton"
 DEFAULT_BUSINESS_TYPE = "entertainment"
-INTERNATIONAL_DAYS_FILE = os.path.join(current_dir, 'data', 'international_days.json')
+INTERNATIONAL_DAYS_FILE = os.path.join(current_dir, 'data', 'commercial_events.json')
 
 # ===== 5. FUNCIONES AUXILIARES CENTRALIZADAS =====
 
@@ -78,7 +77,7 @@ def setup_analysis_module():
         from market_analyzer.business.recommendation_engine import (
             generate_business_recommendations
         )
-        
+
         def perform_analysis(area_name: str, business_type: str, 
                            target_month: Optional[str] = None) -> Dict:
             """Realiza el análisis completo del mercado"""
@@ -133,9 +132,33 @@ full_market_analysis, ANALYSIS_AVAILABLE = setup_analysis_module()
 
 def get_all_data_sources() -> Dict[str, Any]:
     """Obtiene datos de todas las fuentes en una sola llamada"""
-    # 1. Análisis principal
-    market_data = full_market_analysis(DEFAULT_AREA, DEFAULT_BUSINESS_TYPE)
-    recommendations = [clean_recommendation(r) for r in market_data.get('recommendations', [])]
+    
+    # Guardar directorio actual
+    original_dir = os.getcwd()
+    market_data = None
+    
+    try:
+        if ANALYSIS_AVAILABLE:
+            # Cambiar al directorio market_analyzer donde está el CSV
+            os.chdir(market_analyzer_dir)
+            print(f"📁 Cambiando a directorio: {market_analyzer_dir}")
+            
+            # 1. Análisis principal (ahora encontrará el CSV)
+            market_data = full_market_analysis(DEFAULT_AREA, DEFAULT_BUSINESS_TYPE)
+            recommendations = [clean_recommendation(r) for r in market_data.get('recommendations', [])]
+        else:
+            recommendations = []
+            market_data = {}
+            
+    except Exception as e:
+        print(f"❌ Error en análisis: {e}")
+        recommendations = []
+        market_data = {}
+        
+    finally:
+        # VOLVER al directorio original (IMPORTANTE para las otras rutas)
+        os.chdir(original_dir)
+        print(f"📁 Volviendo a directorio: {original_dir}")
     
     # 2. Datos de usuarios
     user_suggestions = load_events()

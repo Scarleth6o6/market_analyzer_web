@@ -1,0 +1,443 @@
+[
+  {
+    "name": "Día de Año Nuevo",
+    "date_element": "Días Internacionales y Mundiales sobre Celebraciones (1)",
+    "url": "/ficha/anyo-nuevo",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Día de Año Nuevo",
+    "date_element": "1 de enero -",
+    "url": "/ficha/anyo-nuevo",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Día de Reyes",
+    "date_element": "6 de enero -",
+    "url": "/ficha/dia-de-reyes",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Día Internacional de la Cometa",
+    "date_element": "14 de enero -",
+    "url": "/ficha/dia-internacional-de-la-cometa",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Día Internacional del Mariachi",
+    "date_element": "21 de enero -",
+    "url": "/ficha/dia-internacional-mariachi",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Año Nuevo Chino",
+    "date_element": "29 de enero -",
+    "url": "/ficha/anyo-nuevo-chino",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Día de la Marmota",
+    "date_element": "2 de febrero -",
+    "url": "/ficha/dia-de-la-marmota",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Día de los Enamorados o Día de San Valentín",
+    "date_element": "14 de febrero -",
+    "url": "/ficha/san-valentin",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Carnaval",
+    "date_element": "27 de febrero -",
+    "url": "/ficha/carnaval",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Lunes de Carnaval",
+    "date_element": "3 de marzo -",
+    "url": "/ficha/lunes-carnaval",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Martes de Carnaval",
+    "date_element": "4 de marzo -",
+    "url": "/ficha/martes-carnaval",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Día Blanco",
+    "date_element": "14 de marzo -",
+    "url": "/ficha/dia-blanco",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Día de San Patricio",
+    "date_element": "17 de marzo -",
+    "url": "/ficha/dia-de-san-patricio",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Equinoccio de Primavera",
+    "date_element": "20 de marzo -",
+    "url": "/ficha/equinoccio-de-primavera",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Día Internacional de Nowruz",
+    "date_element": "21 de marzo -",
+    "url": "/ficha/dia-internacional-de-nowruz",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Solsticio de Verano",
+    "date_element": "21 de junio -",
+    "url": "/ficha/solsticio-verano",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Solsticio de Invierno en el Hemisferio Sur",
+    "date_element": "21 de junio -",
+    "url": "/ficha/solsticio-invierno",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Día de la Pachamama",
+    "date_element": "1 de agosto -",
+    "url": "/ficha/dia-pachamama",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Día Mundial del Paganismo",
+    "date_element": "21 de septiembre -",
+    "url": "/ficha/dia-mundial-paganismo",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Equinoccio de Otoño",
+    "date_element": "22 de septiembre -",
+    "url": "/ficha/equinoccio-otono",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Equinoccio de Primavera (Hemisferio Sur)",
+    "date_element": "22 de septiembre -",
+    "url": "/ficha/equinoccio-de-primavera",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Día de la Raza o Día del Respeto a la Diversidad Cultural",
+    "date_element": "12 de octubre -",
+    "url": "/ficha/dia-raza",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "La Noche del Diablo",
+    "date_element": "30 de octubre -",
+    "url": "/ficha/noche-diablo",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Día Internacional del Champagne",
+    "date_element": "24 de octubre -",
+    "url": "/dias-raros/dia-internacional-champagne",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Día de los Patriotas",
+    "date_element": "11 de septiembre -",
+    "url": "/paises/estados-unidos/dia-patriotas",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Estados Unidos",
+    "date_element": "Estados Unidos",
+    "url": "/paises/estados-unidos",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Navidad Ortodoxa",
+    "date_element": "7 de enero -",
+    "url": "/celebraciones-religiosas/navidad-ortodoxa",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Año Nuevo Ortodoxo",
+    "date_element": "14 de enero -",
+    "url": "/celebraciones-religiosas/anyo-nuevo-ortodoxo",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Imbolc",
+    "date_element": "1 de febrero -",
+    "url": "/celebraciones-religiosas/imbolc",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Comienzo del Ramadán",
+    "date_element": "28 de febrero -",
+    "url": "/celebraciones-religiosas/ramadan",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Domingo de Ramos",
+    "date_element": "13 de abril -",
+    "url": "/celebraciones-religiosas/domingo-ramos",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Jueves Santo",
+    "date_element": "17 de abril -",
+    "url": "/celebraciones-religiosas/jueves-santo",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Viernes Santo",
+    "date_element": "18 de abril -",
+    "url": "/celebraciones-religiosas/viernes-santo",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Lunes de Pascua",
+    "date_element": "21 de abril -",
+    "url": "/celebraciones-religiosas/lunes-pascua",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Pésaj",
+    "date_element": "22 de abril -",
+    "url": "/celebraciones-religiosas/pesaj",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Día del Corpus Christi",
+    "date_element": "19 de junio -",
+    "url": "/celebraciones-religiosas/dia-corpus-christi",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Raas Asana o Año Nuevo Musulmán",
+    "date_element": "26 de junio -",
+    "url": "/celebraciones-religiosas/raas-asana-ano-nuevo-musulman",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Yom Kippur",
+    "date_element": "1 de octubre -",
+    "url": "/celebraciones-religiosas/yom-kipur",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Rosh Hashaná o Año Nuevo Judío",
+    "date_element": "2 de octubre -",
+    "url": "/celebraciones-religiosas/rosh-hashana",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Día de los Presidentes",
+    "date_element": "17 de febrero -",
+    "url": "/paises/estados-unidos/dia-presidentes",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Estados Unidos",
+    "date_element": "Estados Unidos",
+    "url": "/paises/estados-unidos",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Día de la Independencia",
+    "date_element": "4 de julio -",
+    "url": "/paises/estados-unidos/dia-independencia",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Estados Unidos",
+    "date_element": "Estados Unidos",
+    "url": "/paises/estados-unidos",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Día de la Hispanidad o Día de la Fiesta Nacional de España",
+    "date_element": "12 de octubre -",
+    "url": "/paises/españa/dia-hispanidad-fiesta",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "España",
+    "date_element": "España",
+    "url": "/paises/españa",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Día Internacional de la Mujer",
+    "date_element": "8 de marzo -",
+    "url": "/ficha/dia-internacional-mujer",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Día Mundial del Agua",
+    "date_element": "22 de marzo -",
+    "url": "/ficha/dia-mundial-agua",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Día Mundial del Medio Ambiente",
+    "date_element": "5 de junio -",
+    "url": "/ficha/dia-mundial-medio-ambiente",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Día de los Enamorados o Día de San Valentín",
+    "date_element": "14 de febrero -",
+    "url": "/ficha/san-valentin",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Día Mundial de la Alimentación",
+    "date_element": "16 de octubre -",
+    "url": "/ficha/dia-mundial-de-la-alimentacion",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Día Mundial de la Salud",
+    "date_element": "7 de abril -",
+    "url": "/ficha/dia-mundial-salud",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Día Mundial del Perro",
+    "date_element": "21 de julio -",
+    "url": "/ficha/dia-mundial-perro",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Día Mundial contra el Cáncer",
+    "date_element": "4 de febrero -",
+    "url": "/ficha/dia-mundial-cancer",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Día Internacional de la Lucha contra el Cáncer de Mama",
+    "date_element": "19 de octubre -",
+    "url": "/ficha/dia-internacional-cancer-mama",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Día Mundial sin Tabaco",
+    "date_element": "31 de mayo -",
+    "url": "/ficha/dia-mundial-sin-tabaco",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Día de las Naciones Unidas",
+    "date_element": "24 de octubre -",
+    "url": "/ficha/dia-de-las-naciones-unidas",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Día Internacional de la Felicidad",
+    "date_element": "20 de marzo -",
+    "url": "/ficha/dia-internacional-felicidad",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Día de las Bromas de Abril o Día Internacional de las Bromas",
+    "date_element": "1 de abril -",
+    "url": "/ficha/aprils-fools-day",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Día Internacional del Abrazo",
+    "date_element": "21 de enero -",
+    "url": "/ficha/dia-internacional-del-abrazo",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Día del Amigo",
+    "date_element": "20 de julio -",
+    "url": "/ficha/dia-del-amigo",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Nochebuena",
+    "date_element": "24 de diciembre -",
+    "url": "/ficha/nochebuena",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Navidad",
+    "date_element": "25 de diciembre -",
+    "url": "/ficha/navidad",
+    "type": "international_day",
+    "popular": true
+  },
+  {
+    "name": "Nochevieja",
+    "date_element": "31 de diciembre -",
+    "url": "/ficha/nochevieja",
+    "type": "international_day",
+    "popular": true
+  }
+]
